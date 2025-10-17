@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: auto;
+}
+h1, h2{
+    font-family: "Roboto Condensed", sans-serif;
+}
+body{
+    font-family: "Roboto Condensed", sans-serif;
+    background-color: rgb(155, 155, 155);
+}
+
+header {
+    background-color: rgb(52, 52, 52);
+    text-align: center;
+    color: #80718f;
+    border-bottom: solid 5px #8b7b9b; /* ESTE ES UN COMENTARIO EN CSS*/ 
+    padding-top: 30px 0;
+}
+
+nav {
+    background-color: #80718f;
+    padding: 30px 20px;
+    border-bottom: 5px solid #8b7b9b;
+    font-size: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    padding: 10px;
+    text-transform: capitalize;
+}
+
+nav a:hover {
+    background-color: #8f0aa3;
+}
+
+#bienvenida {
+    padding: 30px;
+    text-align: center;
+}
+
+#proyectos {
+    background-color: #80718f;
+    padding: 30px 20px;
+
+}
+
+.lista-proyectos {
+    display: flex;
+    padding-top: 20px;
+}
+
+.proyecto {
+    width: 30%;
+    border: solid 2px #8f0aa3;
+    padding : 10pX;
+    border-radius: 10PX;
+}
+
+.proyecto h3{
+
+    color: black;
+}
+
+#competencias {
+    padding: 30px 20px;
+
+}
+
+#competencias h2 {
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+#competencias ul {
+    list-style-type:none;
+    display: flex;
+}
+
+#competencias ul li {
+    background-color: #8f0aa3;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+#contacto {
+    padding: 30px;
+    border-top: 2px dashed #8f0aa3;
+}
+
+.campos {
+    padding: 10px;
+    clear: both;
+}
+
+.campos label {
+    font-size: 20px;
+}
+
+.campos input {
+    font-size: 20px;
+    padding: 15px;
+    border: solid 2px #8f0aa3;
+    background-color: rgb(191, 187, 187);
+    border-radius: 10px;
+    width: 30%;
+}
+
+.campos button {
+    padding: 20px;
+    border-radius: 15px;
+    background-color: #8f0aa3;
+    color: black;
+    width: 20%;
+    border: none;
+    font-size: 20px;
+}
+
+footer {
+    padding: 30px;
+    background-color: rgb(52, 52, 52);
+    color: #80718f;
+    font-size: 14px;
+    border-top: solid 5px #8b7b9b;
+    text-align: center;
+}

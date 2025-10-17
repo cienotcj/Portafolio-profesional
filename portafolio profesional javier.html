@@ -3,9 +3,11 @@
 
 <head>
     <title>Portafolio Profesional - Javier Abraham Tinoco Valdez</title>
+    <link rel="stylesheet" href="css/main.css"> <!--ENLAZA EL CSS CON EL HTML-->
 </head>
 
 <body>
+
     <!--TODO LO QUE COLOQUEN AQUI LO VERA EL USUARIO-->
     <header>
         <h1>Portafolio Profesional</h1>
@@ -13,22 +15,96 @@
     </header>
     <!-- MENU DE NAVEGACION-->
     <nav>
-        <a href="#"> Inicio</a>
-        <a href="#"> Sobre Mi</a>
-        <a href="#"> Mi Experiencia</a>
+        <a href="bienvenida"> Sobre mi</a>
+        <a href="Proyectos"> Proyectos tecnologicos</a>
+        <a href="Competencias"> Competencias profesionales</a>
         <a href="#"> Contactame</a>
     </nav>
     <!--CONTENIDO PRINCIPAL-->
     <main>
-        <section>
+        <section id="bienvenida">
             <h2>Bienvenidos a mi portafolio profesional</h2>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+            <p>Min nombre es <mark> Abraham Tinoco Valdez </mark> soy capitalisa en <strong>Tecnologias de la
+                    informacion</strong> Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the
                 industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and
                 scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap
                 into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the
                 release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing
                 software like Aldus PageMaker including versions of Lorem Ipsum.</p>
-                <img alt= "foto de perfil"src="https://images.pexels.com/photos/1435517/pexels-photo-1435517.jpeg" width="200"/>
+            <p>Mi <small>Frase favorita es:</small> <i>Primero resuelvo el problema.....</i></p>
+            <img alt="foto de perfil" src="foto.jpeg" width="200" />
+        </section>
+        <section id="proyectos">
+            <h2>Mis proyectos</h2>
+            <div class="lista-proyectos">
+                <article class="proyecto">
+                    <h3>
+                        sistema de estadias
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, delectus vero distinctio
+                            vitae
+                            totam id?</p>
+                    </h3>
+                </article>
+                <article class="proyecto">
+                    <h3>
+                        sistema de veterinarias
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, delectus vero distinctio
+                            vitae
+                            totam id?</p>
+                    </h3>
+                </article>
+                <article class="proyecto">
+                    <h3>
+                        sistema de florerias
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, delectus vero distinctio
+                            vitae
+                            totam id?</p>
+                    </h3>
+                </article>
+            </div>
+        </section>
+        <section id="competencias">
+            <h2>Competencias personales</h2>
+            <h3>Tecnologias y lenguajes</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+                <li>C#</li>
+            </ul>
+            <h3>Nivel de conocimiento</h3>
+
+            <div>
+                <label>HTML</label>
+                <progress min="0" max="100" value="50">50%</progress>
+            </div>
+            <div>
+                <label>JAVASCRIPT</label>
+                <progress min="0" max="100" value="30">30%</progress>
+            </div>
+            <div>
+                <label>CSS</label>
+                <progress min="0" max="100" value="40">40%</progress>
+            </div>
+        </section>
+        <section id="contacto">
+            <h2>Contactame</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consectetur cupiditate molestiae exercitationem
+                omnis praesentium minus.</p>
+            <form>
+                <div class="campos">
+                    <label>Nombre completo</label>
+                    <input type="text" name="nombre" value="" placeholder="Nombre completo"/>
+                </div>
+                <div class="campos">
+                    <label>Telefono</label>
+                    <input type="text" name="telefono" value="" placeholder="*"/>
+                </div>
+                <div class="campos">
+                    <button>Enviar</button>
+                </div>
+            </form>
         </section>
     </main>
     <footer>
